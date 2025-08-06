@@ -1,0 +1,332 @@
+{
+  "level": {
+    "progress": {
+      "title": "🏆 Dein Fortschritt:",
+      "level": "Level",
+      "section": "Abschnitt",
+      "current": "📍 Aktuell:",
+      "progressLabel": "📊 Fortschritt",
+      "viewPreviousLevels": "Vorherige Level anzeigen"
+    },
+    "success": {
+      "title": "🎉 Level abgeschlossen!",
+      "nextLevel": "Nächstes Level",
+      "returnToMap": "Zurück zur Karte",
+      "redirecting": "Weiterleitung...",
+      "missionAccomplished": "Mission erfüllt!🎉",
+      "robotRepaired": "Der Roboter wurde erfolgreich repariert.",
+      "nextChallenge": "Bereit für die nächste Herausforderung? Level {levelNumber} wartet!",
+      "congratulations": "🏆 Glückwunsch! Du hast alle Level abgeschlossen und OOP-Konzepte gemeistert!"
+    },
+    "error": {
+      "title": "❌ Kompilierungsfehler",
+      "fixErrors": "Bitte behebe die Fehler oben und versuche es erneut.",
+      "retry": "Wiederholen",
+      "errorLoadingLevel": "Fehler beim Laden des Levels",
+      "returnToMap": "Zurück zur Karte"
+    },
+    "controls": {
+      "runCode": "Code ausführen",
+      "resetCode": "Code zurücksetzen",
+      "fullscreen": "Vollbild",
+      "exitFullscreen": "Vollbild beenden",
+      "startCoding": "Mit Programmieren beginnen",
+      "compiling": "🔄 Kompiliere...",
+      "runCodeButton": "🚀 Code ausführen"
+    },
+    "dialog": {
+      "endLevel": "Level beenden?",
+      "endLevelDescription": "Bist du sicher, dass du dieses Level beenden und zum Hauptmenü zurückkehren möchtest? Dein Fortschritt wird gespeichert.",
+      "cancel": "Abbrechen",
+      "endLevelButton": "Level beenden",
+      "previousLevels": "Vorherige Level",
+      "codeForLevel": "Code für Level {levelNumber}",
+      "backToLevels": "← Zurück zu Leveln",
+      "viewCode": "Code anzeigen",
+      "loadingCode": "Code wird geladen...",
+      "lastCompletedLevel": "Zuletzt abgeschlossenes Level",
+      "allLevelsInSection": "Alle Level in diesem Abschnitt",
+      "completed": "Abgeschlossen",
+      "notCompleted": "Nicht abgeschlossen"
+    },
+    "header": {
+      "levelComplete": "Level abgeschlossen!",
+      "levelNumber": "Level {levelNumber}"
+    },
+    "polymorphism": {
+      "title": "Lerne Polymorphismus mit Robotern",
+      "exercise": "Übung: Roboter-Fabrik",
+      "description": "Erstelle ein Roboter-Fabrik-System mit Polymorphismus. Du musst:",
+      "steps": {
+        "step1": "Erstelle eine abstrakte {code}Robot{/code} Klasse mit einer abstrakten {code}performTask(){/code} Methode",
+        "step2": "Erstelle drei Robotertypen: {code}CleaningRobot{/code}, {code}AssemblyRobot{/code} und {code}WeldingRobot{/code}",
+        "step3": "Jeder Roboter sollte {code}performTask(){/code} mit seinem spezifischen Verhalten implementieren",
+        "step4": "Erstelle eine {code}RobotFactory{/code} Klasse, die jeden Robotertyp erstellen kann"
+      }
+    }
+  },
+  "home": {
+    "title": "🚀 RoboRescue",
+    "description": "Willkommen bei RoboRescue, wo Programmierung auf Abenteuer trifft! Lerne Programmierkonzepte durch interaktive Herausforderungen.",
+    "clickInstruction": "Klicke auf ein Level",
+    "beginAdventure": "um deine Reise zu beginnen",
+    "editor": {
+      "runCode": "Code ausführen",
+      "helloWorld": "Hallo, Welt!"
+    }
+  },
+  "auth": {
+    "debug": {
+      "title": "🔐 Auth Debug",
+      "authenticated": "Authentifiziert",
+      "userId": "Benutzer-ID",
+      "rememberMe": "Angemeldet bleiben",
+      "hasTokens": "Hat Tokens",
+      "storage": "Speicher",
+      "localStorage": "localStorage",
+      "sessionStorage": "sessionStorage",
+      "none": "Keine"
+    },
+    "signIn": {
+      "title": "Willkommen zurück",
+      "description": "Melde dich an, um deine Reise fortzusetzen",
+      "subtitle": "Gib deine Anmeldedaten ein, um fortzufahren",
+      "email": "E-Mail-Adresse eingeben",
+      "password": "Passwort eingeben",
+      "keepSignedIn": "Angemeldet bleiben",
+      "staySignedIn": "Du bleibst auch nach dem Schließen des Browsers angemeldet",
+      "signOutOnClose": "Beim Schließen des Browsers abmelden",
+      "signIn": "Anmelden",
+      "signingIn": "Anmeldung läuft...",
+      "welcome": "Willkommen!",
+      "orContinueWith": "ODER fortfahren mit",
+      "newToPlatform": "Neu auf unserer Plattform?",
+      "createAccount": "Konto erstellen",
+      "errors": {
+        "missingCredentials": "Bitte gib E-Mail und Passwort ein!"
+      }
+    },
+    "signUp": {
+      "title": "Konto erstellen",
+      "description": "Begleite uns auf dieser spannenden Reise",
+      "subtitle": "Fülle deine Details aus, um zu beginnen",
+      "firstName": "Vorname",
+      "lastName": "Nachname",
+      "username": "Benutzername",
+      "email": "E-Mail-Adresse eingeben",
+      "password": "Passwort erstellen",
+      "confirmPassword": "Passwort bestätigen",
+      "keepSignedIn": "Angemeldet bleiben",
+      "staySignedIn": "Du bleibst auch nach dem Schließen des Browsers angemeldet",
+      "signOutOnClose": "Beim Schließen des Browsers abmelden",
+      "createAccount": "Registrieren",
+      "creatingAccount": "Konto wird erstellt...",
+      "accountCreated": "Konto erstellt!",
+      "orSignUpWith": "Oder registriere dich mit",
+      "alreadyHaveAccount": "Hast du bereits ein Konto?",
+      "signIn": "Anmelden",
+      "errors": {
+        "passwordMismatch": "Die Passwörter stimmen nicht überein!",
+        "requiredFields": "Bitte fülle alle erforderlichen Felder aus!"
+      }
+    }
+  },
+  "map": {
+    "title": "🗺️ Abenteuerkarte",
+    "description": "Teste deine Programmierfähigkeiten mit unserem umfassenden System. Jedes Level wurde entwickelt, um deine Fähigkeiten zu fordern und dein Wissen zu erweitern.",
+    "mapTitle": "🗺️ Abenteuerkarte",
+    "mapDescription": "Begib dich auf deine Programmier-Reise! Jedes Level bietet einzigartige Programmieraufgaben, die deine Fähigkeiten testen und dir helfen, die Kunst der Softwareentwicklung zu meistern.",
+    "clickInstruction": "Klicke auf ein Level",
+    "beginAdventure": "um dein Abenteuer zu beginnen",
+    "levelCount": "Level",
+    "currentLevel": "Aktuelles Level",
+    "status": {
+      "completed": "✓",
+      "current": "▶",
+      "locked": "🔒"
+    },
+    "tooltips": {
+      "availableLevels": "Verfügbare Level",
+      "completed": "Abgeschlossen",
+      "locked": "Gesperrt"
+    }
+  },
+  "landing": {
+    "badge": "OOP Lernen",
+    "title1": "Meistere Objektorientierte",
+    "title2": "Programmierung durch Spiel",
+    "description": "Lerne Konzepte der objektorientierten Programmierung durch interaktive Programmieraufgaben und unterhaltsame Übungen."
+  },
+  "header": {
+    "language": "Sprache",
+    "about": "Über uns",
+    "challenges": "Herausforderungen",
+    "profile": "Profil",
+    "signIn": "Anmelden",
+    "signUp": "Registrieren",
+    "home": "Startseite",
+    "viewProfile": "Profil anzeigen",
+    "logout": "Abmelden"
+  },
+  "challenges": {
+    "title": "🏆 Programmier-Herausforderungen",
+    "description": "Teste deine Programmierfähigkeiten mit unserem umfassenden Aufgabensystem. Jedes Level wurde entwickelt, um deine Fähigkeiten zu fordern und dein Wissen zu erweitern.",
+    "mapTitle": "🗺️ Abenteuerkarte",
+    "mapDescription": "Begib dich auf deine Programmier-Reise! Jedes Level bietet einzigartige Programmieraufgaben, die deine Fähigkeiten testen und dir helfen, die Kunst der Softwareentwicklung zu meistern.",
+    "clickToStart": "Klicke auf ein Level",
+    "toBegin": "um dein Abenteuer zu beginnen"
+  },
+  "about": {
+    "title": "Über unsere Plattform",
+    "description": "Willkommen in der Zukunft des Gamings. Wir bauen eine Plattform, auf der Gamer sich verbinden, messen und unvergessliche Erlebnisse schaffen können.",
+    "features": {
+      "title": "Hauptfunktionen",
+      "gamingExcellence": {
+        "title": "Gaming-Exzellenz",
+        "description": "Erlebe Gaming in seiner besten Form mit unserer modernen Plattform, die für echte Gamer entwickelt wurde."
+      },
+      "communityDriven": {
+        "title": "Community-getrieben",
+        "description": "Schließe dich einer lebendigen Community von Gamern an, die deine Leidenschaft und Begeisterung teilen."
+      },
+      "securePlatform": {
+        "title": "Sichere Plattform",
+        "description": "Deine Sicherheit ist unsere Priorität. Genieße Gaming mit ruhigem Gewissen."
+      },
+      "achievementSystem": {
+        "title": "Erfolgs-System",
+        "description": "Verfolge deinen Fortschritt und verdiene Belohnungen, während du deine Lieblingsspiele meisterst."
+      }
+    },
+    "stats": {
+      "activePlayers": "Aktive Spieler",
+      "gameTitles": "Spieletitel",
+      "support": "Support",
+      "uptime": "Betriebszeit"
+    },
+    "values": {
+      "title": "Unsere Kernwerte",
+      "passion": {
+        "title": "Leidenschaft",
+        "description": "Wir leben und atmen Gaming und bringen diese Leidenschaft in alles ein, was wir tun."
+      },
+      "innovation": {
+        "title": "Innovation",
+        "description": "Wir erweitern ständig die Grenzen, um bessere Gaming-Erlebnisse zu schaffen."
+      },
+      "integrity": {
+        "title": "Integrität",
+        "description": "Vertrauen durch Transparenz und ehrliche Kommunikation aufbauen."
+      }
+    },
+    "mission": {
+      "title": "Unsere Mission",
+      "description": "Wir haben es uns zur Aufgabe gemacht, das Gaming-Erlebnis zu revolutionieren, indem wir eine Plattform schaffen, die Gamer aus allen Lebensbereichen zusammenbringt. Unser Ziel ist es, eine Community zu fördern, in der jeder seinen Platz findet, egal ob du ein Gelegenheitsspieler oder ein Wettkampfspieler bist.",
+      "vision": {
+        "title": "Unsere Vision",
+        "description": "Die inklusivste und fesselndste Gaming-Plattform zu schaffen, auf der Spieler sich verbinden, messen und bleibende Erinnerungen schaffen können. Wir stellen uns eine Zukunft vor, in der Gaming Grenzen überschreitet und Menschen zusammenbringt."
+      },
+      "promise": {
+        "title": "Unser Versprechen",
+        "description": "Wir verpflichten uns, eine sichere, faire und angenehme Gaming-Umgebung zu bieten. Unsere Plattform wird sich kontinuierlich mit Spieler-Feedback und technologischen Fortschritten weiterentwickeln, um das bestmögliche Erlebnis zu bieten."
+      },
+      "communityFocus": {
+        "title": "Community-Fokus",
+        "description": "Der Aufbau einer starken, unterstützenden Community steht im Mittelpunkt alles, was wir tun. Wir fördern Zusammenarbeit, Fairplay und positive Interaktionen unter allen unseren Spielern."
+      },
+      "innovation": {
+        "title": "Innovation",
+        "description": "Wir erweitern ständig die Grenzen des Möglichen im Gaming. Von modernsten Funktionen bis zur nahtlosen Integration streben wir danach, der Zeit voraus zu sein."
+      }
+    },
+    "demo": {
+      "title": "Roboter-Assistent Demo",
+      "description": "Probiere unsere persistenten Roboter-Nachrichten aus. Diese Nachrichten bleiben sichtbar, bis du sie manuell schließt.",
+      "showMessage": "Roboter-Nachricht anzeigen",
+      "closeMessage": "Nachricht schließen",
+      "autoHideMessage": "Auto-Hide Nachricht"
+    }
+  },
+  "profile": {
+    "title": "Profil",
+    "stats": "Deine Statistiken",
+    "progress": "Fortschritt",
+    "achievements": "Erfolge",
+    "settings": "Einstellungen",
+    "completedLevels": "Abgeschlossene Level",
+    "currentLevel": "Aktuelles Level",
+    "totalPoints": "Gesamtpunkte",
+    "joined": "Beigetreten",
+    "noLevelsCompleted": "Keine Level abgeschlossen",
+    "levelsCompleted": "Level abgeschlossen",
+    "levelsCompletedPlural": "Level abgeschlossen",
+    "learningProgress": "Lernfortschritt",
+    "totalCompleted": "Gesamt abgeschlossen",
+    "highestLevel": "Höchstes Level",
+    "currentSection": "Aktueller Abschnitt",
+    "recentLevels": "Letzte Level",
+    "editProfile": "Profil bearbeiten",
+    "cancel": "Abbrechen",
+    "saveChanges": "Änderungen speichern",
+    "saving": "Speichern...",
+    "firstName": "Vorname",
+    "lastName": "Nachname",
+    "username": "Benutzername",
+    "email": "E-Mail",
+    "birthDate": "Geburtsdatum",
+    "enterFirstName": "Vorname eingeben",
+    "enterLastName": "Nachname eingeben",
+    "enterUsername": "Benutzername eingeben",
+    "enterEmail": "E-Mail eingeben",
+    "loadingProfile": "Profil wird geladen...",
+    "profileNotFound": "Profil nicht gefunden",
+    "retry": "Wiederholen"
+  },
+  "activateEmail": {
+    "title": "E-Mail aktivieren",
+    "description": "Gib den 8-stelligen Code ein, der an deine E-Mail gesendet wurde",
+    "subtitle": "Vervollständige deine Kontoeinrichtung",
+    "email": "E-Mail eingeben",
+    "activationCode": "8-stelligen Aktivierungscode eingeben",
+    "codeDescription": "Gib den 8-stelligen Code ein, der an deine E-Mail gesendet wurde",
+    "activateEmail": "E-Mail aktivieren",
+    "activating": "Aktivierung läuft...",
+    "activated": "Aktiviert!",
+    "successMessage": "E-Mail erfolgreich aktiviert! Weiterleitung...",
+    "alreadyActivated": "Bereits aktiviert?",
+    "signInHere": "Hier anmelden",
+    "errors": {
+      "missingFields": "Bitte gib sowohl E-Mail als auch Aktivierungstoken ein!",
+      "invalidTokenLength": "Aktivierungstoken muss genau 8 Zeichen lang sein!",
+      "activationFailed": "E-Mail-Aktivierung fehlgeschlagen",
+      "unexpectedError": "Ein unerwarteter Fehler ist aufgetreten"
+    }
+  },
+  "footer": {
+    "company": {
+      "title": "Unternehmen",
+      "description": "Wir bauen die Zukunft der Programmierausbildung mit interaktiven und fesselnden Erlebnissen."
+    },
+    "quickLinks": {
+      "title": "Schnelllinks",
+      "aboutUs": "Über uns",
+      "courses": "Kurse",
+      "contact": "Kontakt"
+    },
+    "resources": {
+      "title": "Ressourcen",
+      "blog": "Blog",
+      "documentation": "Dokumentation",
+      "support": "Support"
+    },
+    "connect": {
+      "title": "Verbinden"
+    },
+    "bottomBar": {
+      "copyright": "© {year} Ihr Unternehmen. Alle Rechte vorbehalten.",
+      "privacyPolicy": "Datenschutzrichtlinie",
+      "termsOfService": "Nutzungsbedingungen",
+      "cookiePolicy": "Cookie-Richtlinie"
+    }
+  }
+}

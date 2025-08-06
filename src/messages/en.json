@@ -1,0 +1,333 @@
+{
+  "level": {
+    "progress": {
+      "title": "🏆 Your Progress:",
+      "level": "Level",
+      "section": "Section",
+      "current": "📍 Current:",
+      "progressLabel": "📊 Progress",
+      "viewPreviousLevels": "View Previous Levels"
+    },
+    "success": {
+      "title": "🎉 Level Complete!",
+      "nextLevel": "Next Level",
+      "returnToMap": "Return to Map",
+      "redirecting": "Redirecting...",
+      "missionAccomplished": "Mission Accomplished!🎉",
+      "robotRepaired": "The robot has been repaired successfully.",
+      "nextChallenge": "Ready for the next challenge? Level {levelNumber} awaits!",
+      "congratulations": "🏆 Congratulations! You've completed all levels and mastered OOP concepts!"
+    },
+    "error": {
+      "title": "❌ Compilation Error",
+      "fixErrors": "Please fix the errors above and try again.",
+      "retry": "Retry",
+      "errorLoadingLevel": "Error Loading Level",
+      "returnToMap": "Return to Map"
+    },
+    "controls": {
+      "runCode": "Run Code",
+      "resetCode": "Reset Code",
+      "fullscreen": "Fullscreen",
+      "exitFullscreen": "Exit Fullscreen",
+      "startCoding": "Start Coding",
+      "compiling": "🔄 Compiling...",
+      "runCodeButton": "🚀 Run Code"
+    },
+    "dialog": {
+      "endLevel": "End Level?",
+      "endLevelDescription": "Are you sure you want to end this level and return to the main menu? Your progress will be saved.",
+      "cancel": "Cancel",
+      "endLevelButton": "End Level",
+      "previousLevels": "Previous Levels",
+      "codeForLevel": "Code for Level {levelNumber}",
+      "backToLevels": "← Back to Levels",
+      "viewCode": "View Code",
+      "loadingCode": "Loading code...",
+      "lastCompletedLevel": "Last Completed Level",
+      "allLevelsInSection": "All Levels in Section",
+      "completed": "Completed",
+      "notCompleted": "Not Completed"
+    },
+    "header": {
+      "levelComplete": "Level Complete!",
+      "levelNumber": "Level {levelNumber}"
+    },
+    "polymorphism": {
+      "title": "Learn Polymorphism with Robots",
+      "exercise": "Exercise: Robot Factory",
+      "description": "Create a robot factory system using polymorphism. You need to:",
+      "steps": {
+        "step1": "Create an abstract {code}Robot{/code} class with an abstract {code}performTask(){/code} method",
+        "step2": "Create three robot types: {code}CleaningRobot{/code}, {code}AssemblyRobot{/code}, and {code}WeldingRobot{/code}",
+        "step3": "Each robot should implement {code}performTask(){/code} with its specific behavior",
+        "step4": "Create a {code}RobotFactory{/code} class that can create any type of robot"
+      }
+    }
+  },
+  "home": {
+    "title": "🚀 RoboRescue",
+    "description": "Welcome to RoboRescue, where coding meets adventure! Learn programming concepts through interactive challenges.",
+    "clickInstruction": "Click on any level",
+    "beginAdventure": "to start your journey",
+    "editor": {
+      "runCode": "Run Code",
+      "helloWorld": "Hello, World!"
+    }
+  },
+  "auth": {
+    "debug": {
+      "title": "🔐 Auth Debug",
+      "authenticated": "Authenticated",
+      "userId": "User ID",
+      "rememberMe": "Remember Me",
+      "hasTokens": "Has Tokens",
+      "storage": "Storage",
+      "localStorage": "localStorage",
+      "sessionStorage": "sessionStorage",
+      "none": "None"
+    },
+    "signIn": {
+      "title": "Welcome Back",
+      "description": "Sign in to continue your journey",
+      "subtitle": "Enter your credentials to proceed",
+      "email": "Enter your email",
+      "password": "Enter your password",
+      "keepSignedIn": "Keep me signed in",
+      "staySignedIn": "You'll stay signed in even after closing the browser",
+      "signOutOnClose": "Sign out when you close the browser",
+      "signIn": "Sign In",
+      "signingIn": "Signing in...",
+      "welcome": "Welcome!",
+      "orContinueWith": "OR continue with",
+      "newToPlatform": "New to our platform?",
+      "createAccount": "Create an account",
+      "errors": {
+        "missingCredentials": "Please enter both email and password!"
+      }
+    },
+    "signUp": {
+      "title": "Create Account",
+      "description": "Join us on this exciting journey",
+      "subtitle": "Fill in your details to get started",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "username": "Username",
+      "email": "Enter your email",
+      "password": "Create a password",
+      "confirmPassword": "Confirm your password",
+      "keepSignedIn": "Keep me signed in",
+      "staySignedIn": "You'll stay signed in even after closing the browser",
+      "signOutOnClose": "Sign out when you close the browser",
+      "createAccount": "Sign Up",
+      "creatingAccount": "Creating account...",
+      "accountCreated": "Account Created!",
+      "orSignUpWith": "Or sign up with",
+      "alreadyHaveAccount": "Already have an account?",
+      "signIn": "Sign in",
+      "errors": {
+        "passwordMismatch": "Passwords do not match!",
+        "requiredFields": "Please fill in all required fields!"
+      }
+    }
+  },
+
+  "map": {
+    "title": "🗺️ Adventure Map",
+    "description": "Test your programming skills with our comprehensive challenge system. Each level is designed to push your abilities and expand your knowledge.",
+    "mapTitle": "🗺️ Adventure Map",
+    "mapDescription": "Embark on your coding journey! Each level presents unique programming challenges that will test your skills and help you master the art of software development.",
+    "clickInstruction": "Click on any level",
+    "beginAdventure": "to begin your adventure",
+    "levelCount": "Levels",
+    "currentLevel": "Current Level",
+    "status": {
+      "completed": "✓",
+      "current": "▶",
+      "locked": "🔒"
+    },
+    "tooltips": {
+      "availableLevels": "Available Levels",
+      "completed": "Completed",
+      "locked": "Locked"
+    }
+  },
+  "landing": {
+    "badge": "Learn OOP",
+    "title1": "Master Object-Oriented",
+    "title2": "Programming Through Play",
+    "description": "Learn Object-Oriented Programming concepts through interactive coding challenges and fun exercises."
+  },
+  "header": {
+    "language": "Language",
+    "about": "About",
+    "challenges": "Challenges",
+    "profile": "Profile",
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "home": "Home",
+    "viewProfile": "View Profile",
+    "logout": "Logout"
+  },
+  "challenges": {
+    "title": "🏆 Coding Challenges",
+    "description": "Test your programming skills with our comprehensive challenge system. Each level is designed to push your abilities and expand your knowledge.",
+    "mapTitle": "🗺️ Adventure Map",
+    "mapDescription": "Embark on your coding journey! Each level presents unique programming challenges that will test your skills and help you master the art of software development.",
+    "clickToStart": "Click on any level",
+    "toBegin": "to begin your adventure"
+  },
+  "about": {
+    "title": "About Our Platform",
+    "description": "Welcome to the future of gaming. We're building a platform where gamers can connect, compete, and create unforgettable experiences.",
+    "features": {
+      "title": "Key Features",
+      "gamingExcellence": {
+        "title": "Gaming Excellence",
+        "description": "Experience gaming at its finest with our cutting-edge platform designed for true gamers."
+      },
+      "communityDriven": {
+        "title": "Community Driven",
+        "description": "Join a vibrant community of gamers who share your passion and enthusiasm."
+      },
+      "securePlatform": {
+        "title": "Secure Platform",
+        "description": "Your security is our priority. Enjoy gaming with peace of mind."
+      },
+      "achievementSystem": {
+        "title": "Achievement System",
+        "description": "Track your progress and earn rewards as you master your favorite games."
+      }
+    },
+    "stats": {
+      "activePlayers": "Active Players",
+      "gameTitles": "Game Titles",
+      "support": "Support",
+      "uptime": "Uptime"
+    },
+    "values": {
+      "title": "Our Core Values",
+      "passion": {
+        "title": "Passion",
+        "description": "We live and breathe gaming, bringing that passion to everything we do."
+      },
+      "innovation": {
+        "title": "Innovation",
+        "description": "Constantly pushing boundaries to create better gaming experiences."
+      },
+      "integrity": {
+        "title": "Integrity",
+        "description": "Building trust through transparency and honest communication."
+      }
+    },
+    "mission": {
+      "title": "Our Mission",
+      "description": "We're on a mission to revolutionize the gaming experience by creating a platform that brings together gamers from all walks of life. Our goal is to foster a community where everyone can find their place, whether you're a casual player or a competitive gamer.",
+      "vision": {
+        "title": "Our Vision",
+        "description": "To create the most inclusive and engaging gaming platform where players can connect, compete, and create lasting memories. We envision a future where gaming transcends boundaries and brings people together."
+      },
+      "promise": {
+        "title": "Our Promise",
+        "description": "We commit to providing a secure, fair, and enjoyable gaming environment. Our platform will continuously evolve with player feedback and technological advancements to deliver the best possible experience."
+      },
+      "communityFocus": {
+        "title": "Community Focus",
+        "description": "Building a strong, supportive community is at the heart of everything we do. We encourage collaboration, sportsmanship, and positive interactions among all our players."
+      },
+      "innovation": {
+        "title": "Innovation",
+        "description": "We're constantly pushing the boundaries of what's possible in gaming. From cutting-edge features to seamless integration, we strive to stay ahead of the curve."
+      }
+    },
+    "demo": {
+      "title": "Robot Assistant Demo",
+      "description": "Try our persistent robot messages. These messages stay visible until you manually close them.",
+      "showMessage": "Show Robot Message",
+      "closeMessage": "Close Message",
+      "autoHideMessage": "Auto-Hide Message"
+    }
+  },
+  "profile": {
+    "title": "Profile",
+    "stats": "Your Stats",
+    "progress": "Progress",
+    "achievements": "Achievements",
+    "settings": "Settings",
+    "completedLevels": "Completed Levels",
+    "currentLevel": "Current Level",
+    "totalPoints": "Total Points",
+    "joined": "Joined",
+    "noLevelsCompleted": "No levels completed",
+    "levelsCompleted": "level completed",
+    "levelsCompletedPlural": "levels completed",
+    "learningProgress": "Learning Progress",
+    "totalCompleted": "Total Completed",
+    "highestLevel": "Highest Level",
+    "currentSection": "Current Section",
+    "recentLevels": "Recent Levels",
+    "editProfile": "Edit Profile",
+    "cancel": "Cancel",
+    "saveChanges": "Save Changes",
+    "saving": "Saving...",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "username": "Username",
+    "email": "Email",
+    "birthDate": "Birth Date",
+    "enterFirstName": "Enter first name",
+    "enterLastName": "Enter last name",
+    "enterUsername": "Enter username",
+    "enterEmail": "Enter email",
+    "loadingProfile": "Loading profile...",
+    "profileNotFound": "Profile not found",
+    "retry": "Retry"
+  },
+  "activateEmail": {
+    "title": "Activate Your Email",
+    "description": "Enter the 8-character code sent to your email",
+    "subtitle": "Complete your account setup",
+    "email": "Enter your email",
+    "activationCode": "Enter 8-character activation code",
+    "codeDescription": "Enter the 8-character code sent to your email",
+    "activateEmail": "Activate Email",
+    "activating": "Activating...",
+    "activated": "Activated!",
+    "successMessage": "Email activated successfully! Redirecting...",
+    "alreadyActivated": "Already activated?",
+    "signInHere": "Sign in here",
+    "errors": {
+      "missingFields": "Please enter both email and activation token!",
+      "invalidTokenLength": "Activation token must be exactly 8 characters!",
+      "activationFailed": "Failed to activate email",
+      "unexpectedError": "An unexpected error occurred"
+    }
+  },
+  "footer": {
+    "company": {
+      "title": "Company",
+      "description": "Building the future of coding education with interactive and engaging experiences."
+    },
+    "quickLinks": {
+      "title": "Quick Links",
+      "aboutUs": "About Us",
+      "courses": "Courses",
+      "contact": "Contact"
+    },
+    "resources": {
+      "title": "Resources",
+      "blog": "Blog",
+      "documentation": "Documentation",
+      "support": "Support"
+    },
+    "connect": {
+      "title": "Connect"
+    },
+    "bottomBar": {
+      "copyright": "© {year} Your Company. All rights reserved.",
+      "privacyPolicy": "Privacy Policy",
+      "termsOfService": "Terms of Service",
+      "cookiePolicy": "Cookie Policy"
+    }
+  }
+}
